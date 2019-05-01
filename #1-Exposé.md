@@ -13,4 +13,7 @@ Er versucht nebenbei das Studium zu beenden, hat jedoch noch Module aus dem Grun
 
 ### 1.3 Projektziele
 
+Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, nach Lerngruppen bzw. Events zu suchen,die seinen Anforderungen entsprechen. 
+Langfristig soll das System den Lernerfolg des Nutzers verbessern, durch das Finden und Organisieren Gleichgesinnter. 
+
  
