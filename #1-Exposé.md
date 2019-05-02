@@ -13,6 +13,6 @@ Jedoch studiert er mittlerweile in Leipzig und er kennt keine Fc Fans mit denen 
 
 ### 1.3 Projektziele
 
-Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht,Fangruppen bzw. nach Events(Fußballpartie) zu suchen,die seinen Anforderungen entsprechen. 
+Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, Fangruppen bzw. nach Events(Fußballpartien) zu suchen, die seinen Anforderungen entsprechen. 
 Langfristig soll das System den Nutzer dabei unterstützen Gleichgesinnte zu finden und sich mit diesen organisieren zu können.
  
