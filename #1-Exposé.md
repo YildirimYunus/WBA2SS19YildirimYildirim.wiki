@@ -4,16 +4,15 @@ Diese Dokumentation umfasst den Workshop-Teil des Moduls "Web-basierte Anwendung
 
 ### 1.2 Problemszenario
 
-Laura ist im ersten Semester ihres Studiums und hat bereits jetzt schon Probleme mit der Menge an Inhalten.
-Beim Lernen der Inhalte hat sie Probleme, weil ihr oft das Verständnis für diese fehlt. Während ihrer Schulzeit
-hat sie immer in Gruppen gelernt, was ich durchaus geholfen hat. In Ihrer Uni hat sie keine Lerngruppe.
-
-Peter ist bereits im 12. Semester seines Studiums und ist bereits ins Berufsleben eingestiegen.
-Er versucht nebenbei das Studium zu beenden, hat jedoch noch Module aus dem Grundstudium offen und keinerlei Zeit Vorlesungen zu besuchen. Er weiß nicht inwiefern sich die Veranstaltungen geändert haben und kennt auch niemanden mehr den er fragen könnte bzw. mit dem er zusammen lernen könnte.
+Moritz ist 23 Jahre alt und geboren in Köln und leidenschaftlicher Fan des Fc Köln.
+Seit der WM 2014, in der Deutschland Weltmeister geworden ist, ist er auch großer Fan des Public Viewings bzw.
+des gemeinsamen Schauen von Fußballpartien. Seiner Meinung nach ist es das, was den Fußball ausmacht.
+Gemeinsam das Team anzufeuern, das gleiche Ziel mehrerer Menschen. Ein Wir Gefühl zu schaffen.
+In Köln ist es ihm einfach gefallen solche Events zu organisieren bzw. mit einigen gleichgesinnten Kollegen sich zu treffen und das Spiel zu schauen.
+Jedoch studiert er mittlerweile in Leipzig und er kennt keine Fc Fans mit denen er gemeinsam am Wochenende das Spiel schauen kann.
 
 ### 1.3 Projektziele
 
-Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, nach Lerngruppen bzw. Events zu suchen,die seinen Anforderungen entsprechen. 
-Langfristig soll das System den Lernerfolg des Nutzers verbessern, durch das Finden und Organisieren Gleichgesinnter. 
-
+Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht,Fangruppen bzw. nach Events(Fußballpartie) zu suchen,die seinen Anforderungen entsprechen. 
+Langfristig soll das System den Nutzer dabei unterstützen Gleichgesinnte zu finden und sich mit diesen organisieren zu können.
  
