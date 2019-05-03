@@ -17,8 +17,18 @@
 | Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
 |---|:--|:--|:--|:--|:--|
 | /groups  | POST  | Fügt eine neue Gruppe hinzu  | application/json | application/json   | `200 (OK), 201 (Created), 204 (No Content)`  |
-| /groups| GET  | Gibt alle Gruppen aus | text/plain  | text/plain  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /groups| GET  | Gibt alle Gruppen aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 | /groups/:groupID  | GET  | Gibt eine bestimmte Gruppe aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 | /groups/:groupID  | PUT  | Aktualisiert Informationen über bestimmte Gruppe | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
 | /groups/:groupID  | DELETE  | Löscht bestimmte Gruppe | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
 | /groups/?tag=filter  | GET | Filtert Gruppen nach einem oder mehreren bestimmten Tag(s)  | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+
+### Teams
+
+| Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
+|---|:--|:--|:--|:--|:--|
+| /teams  | GET    | Gibt alle Teams aus  | text/plain | application/json   | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/?name=search| GET  | Game-Liste wird nach bestimmten Parameter durchsucht | text/plain  | application/json   | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/?tag=filter  | GET  | Filtert Games nach einem bestimmten Tag | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/:gameID  | GET    | Gibt Information zu einen bestimmten Game zurück | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+
