@@ -62,8 +62,8 @@ Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Re
 |  `405 - Method Not Allowed` | Anwendung dieser HTTP-Methode nicht erlaubt  |
 |  `406 - Not Acceptable` | Ein bestimmter Content-Type einer Ressource steht nicht zur Verfügung  |
 |  `408 - Request Timeout` | Client hat eine Anfrage nicht vollständig innerhalb des Zeitlimits erhalten  |
-|  `409 - Conflict` |   |
-|  `415 - Unsupported Media Type` |   |
-|  `500 - Internal Server Error` |   |
-|  `501 - Not Implemented` |   |
-|  `503 - Service Unavailable` |   |
+|  `409 - Conflict` |  Eine Anfrage konnte nicht beantwortet werden, weil eine bestimmte Ressource nicht mit dem derzeitigen Ressourcen-Zustand übereinstimmt |
+|  `415 - Unsupported Media Type` | Dienstnutzer stellt eine Anfrage mit einem nicht unterstützten Content-Type  |
+|  `500 - Internal Server Error` | Allgemeine Meldung, wenn ein unerwarteter Server-Fehler aufgetreten ist und die Anfrage aufgrund dessen nicht ausgeführt werden konnte  |
+|  `501 - Not Implemented` | Die angeforderte Funktionalität einer Anfrage wird zu dem Zeitpunkt nicht bereitgestellt  |
+|  `503 - Service Unavailable` | Der Server ist derzeit nicht verfügbar  |
