@@ -46,7 +46,5 @@
 ### 3.2 Ressourcen
 
 Die Definition der Ressourcen wurde abgeleitet von essentiellen Schlüsselwörtern aus dem Exposé.
-Das Exposé beschreibt eine Gruppe von Nutzern (Ressource : User) und deren Zusammentreffen in Gruppen 
-***
-(Ressource : FanGruppe) abhängig von der Mannschaft (Ressource : Teams), die sie unterstützen.
+Das Exposé beschreibt eine Gruppe von Nutzern (Ressource : User) und deren Zusammentreffen und gemeinsames Schauen in Gruppen (Ressource : FanGruppe) abhängig von der Mannschaft (Ressource : Teams), die sie unterstützen.
 Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Ressource : Event), die ein Nutzer erstellen oder betreten kann.
