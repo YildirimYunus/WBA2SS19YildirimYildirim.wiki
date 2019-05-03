@@ -50,3 +50,20 @@ Das Exposé beschreibt eine Gruppe von Nutzern (Ressource : User) und deren Zusa
 Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Ressource : Event), die ein Nutzer erstellen oder betreten kann.
 
 ## 3.3 HTTP Statuscodes
+
+| Statuscode  | Beschreibung | 
+|---|:--|
+|  `200 - OK` | Erfolgreiches Abrufen einer Repräsentation durch GET oder PUT  | 
+|  `201 - Created` | Erfolgreiches Anlegen einer Ressource durch POST  |
+|  `204 - No Content` | Löschen einer Ressource durch DELETE  |
+|  `301 - Permanent Redirect` | Weiterleitung bei verschobener Ressource  |
+|  `400 - Bad Request` | Die Anfrage wurde aufgrund von fehlerhafter Syntax nicht vom Server verstanden  |
+|  `404 - Not Found` | Dienstnutzer versucht auf nicht vorhandene Ressource zuzugreifen  |
+|  `405 - Method Not Allowed` | Anwendung dieser HTTP-Methode nicht erlaubt  |
+|  `406 - Not Acceptable` | Ein bestimmter Content-Type einer Ressource steht nicht zur Verfügung  |
+|  `408 - Request Timeout` | Client hat eine Anfrage nicht vollständig innerhalb des Zeitlimits erhalten  |
+|  `409 - Conflict` |   |
+|  `415 - Unsupported Media Type` |   |
+|  `500 - Internal Server Error` |   |
+|  `501 - Not Implemented` |   |
+|  `503 - Service Unavailable` |   |
