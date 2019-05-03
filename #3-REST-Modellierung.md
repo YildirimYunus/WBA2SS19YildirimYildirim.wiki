@@ -32,3 +32,13 @@
 | /teams/?tag=filter  | GET  | Filtert Games nach einem bestimmten Tag | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 | /teams/:gameID  | GET    | Gibt Information zu einen bestimmten Game zurück | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 
+### Events
+
+| Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
+|---|:--|:--|:--|:--|:--|
+| /events | POST | Fügt ein neues Event hinzu | application/json | application/json   | `200 (OK), 201 (Created), 204 (No Content)`  |
+| /events | GET  | Gibt alle Events aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /events/:eventID | GET  | Gibt ein bestimmtes Event aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /events/:eventID | PUT  | Aktualisiert Informationen über bestimmtes Event | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /events/:eventID | DELETE  | Löscht bestimmtes Event | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
+| /events/?tag=filter | GET | Filtert Events nach einem bestimmten Tag  | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
