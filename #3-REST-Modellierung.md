@@ -43,8 +43,10 @@
 | /events/:eventID | DELETE  | Löscht bestimmtes Event | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
 | /events/?tag=filter | GET | Filtert Events nach einem bestimmten Tag  | text/plain | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 
-### 3.2 Ressourcen
+## 3.2 Ressourcen
 
 Die Definition der Ressourcen wurde abgeleitet von essentiellen Schlüsselwörtern aus dem Exposé.
 Das Exposé beschreibt eine Gruppe von Nutzern (Ressource : User) und deren Zusammentreffen und gemeinsames Schauen in Gruppen (Ressource : FanGruppe) abhängig von der Mannschaft (Ressource : Teams), die sie unterstützen.
 Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Ressource : Event), die ein Nutzer erstellen oder betreten kann.
+
+## 3.3 HTTP Statuscodes
