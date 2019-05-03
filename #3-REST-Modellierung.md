@@ -38,7 +38,7 @@
 |---|:--|:--|:--|:--|:--|
 | /events | POST | Fügt ein neues Event hinzu | application/json | application/json   | `200 (OK), 201 (Created), 204 (No Content)`  |
 | /events | GET  | Gibt alle Events aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /events/:eventID | GET  | Gibt ein bestimmtes Event aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /events/:eventID | PUT  | Aktualisiert Informationen über bestimmtes Event | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /events/:eventID | DELETE  | Löscht bestimmtes Event | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
-| /events/?tag=filter | GET | Filtert Events nach einem bestimmten Tag  | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
+| /events/:eventID | GET  | Gibt ein bestimmtes Event aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)` |
+| /events/:eventID | PUT  | Aktualisiert Informationen über bestimmtes Event | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
+| /events/:eventID | DELETE  | Löscht bestimmtes Event | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
+| /events/?tag=filter | GET | Filtert Events nach einem bestimmten Tag  | text/plain | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
