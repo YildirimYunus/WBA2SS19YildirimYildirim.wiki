@@ -17,8 +17,8 @@
 | Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
 |---|:--|:--|:--|:--|:--|
 | /groups  | POST  | Fügt eine neue Gruppe hinzu  | application/json | application/json   | `200 (OK), 201 (Created), 204 (No Content)`  |
-| /groups| GET  | Gibt alle Gruppen aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /groups| GET  | Gibt alle Gruppen aus | text/plain  | text/plain  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 | /groups/:groupID  | GET  | Gibt eine bestimmte Gruppe aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /groups/:groupID  | PUT  | Aktualisiert Informationen über bestimmte Gruppe | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /groups/:groupID  | DELETE  | Löscht bestimmte Gruppe | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
-| /groups/?tag=filter  | GET | Filtert Gruppen nach einem oder mehreren bestimmten Tag(s)  | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
+| /groups/:groupID  | PUT  | Aktualisiert Informationen über bestimmte Gruppe | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
+| /groups/:groupID  | DELETE  | Löscht bestimmte Gruppe | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
+| /groups/?tag=filter  | GET | Filtert Gruppen nach einem oder mehreren bestimmten Tag(s)  | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
