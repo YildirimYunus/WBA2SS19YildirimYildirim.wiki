@@ -1,1 +1,1 @@
-![Alt text](![sd](/Users/YunusYildirim/Desktop/Bildschirmfoto 2019-04-01 um 15.43.55.png))
+/Users/YunusYildirim/Desktop/Bildschirmfoto 2019-04-01 um 15.43.44.png
