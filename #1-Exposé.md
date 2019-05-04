@@ -7,12 +7,14 @@ Diese Dokumentation umfasst den Workshop-Teil des Moduls "Web-basierte Anwendung
 Moritz ist 23 Jahre alt und geboren in Köln und leidenschaftlicher Fan des Fc Köln.
 Seit der WM 2014, in der Deutschland Weltmeister geworden ist, ist er auch großer Fan des Public Viewings bzw.
 des gemeinsamen Schauen von Fußballpartien. Seiner Meinung nach ist es das, was den Fußball ausmacht.
-Gemeinsam das Team anzufeuern, das gleiche Ziel mehrerer Menschen. Ein Wir Gefühl zu schaffen.
+Gemeinsam als Gruppe das Team anzufeuern, ein und das selbe Ziel mit mehreren Menschen zu teilen.
+Ein Wir Gefühl zu schaffen.
 In Köln ist es ihm einfach gefallen solche Events zu organisieren bzw. mit einigen gleichgesinnten Kollegen sich zu treffen und das Spiel zu schauen.
 Jedoch studiert er mittlerweile in Leipzig und er kennt keine Fc Fans mit denen er gemeinsam am Wochenende das Spiel schauen kann.
 
 ## 1.3 Projektziele
 
-Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, Fangruppen bzw. nach Events(Fußballpartien) zu suchen, die seinen Anforderungen entsprechen. 
+Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, Fangruppen bzw. nach Events(Fußballpartien) zu suchen bzw. zu erstellen, die seinen Anforderungen entsprechen.
+Diese Gruppen und Events sind ortsabhängig und werden dementsprechend kategorisiert.
 Langfristig soll das System den Nutzer dabei unterstützen Gleichgesinnte zu finden und sich mit diesen organisieren zu können.
  
