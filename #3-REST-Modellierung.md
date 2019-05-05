@@ -28,9 +28,9 @@
 | Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
 |---|:--|:--|:--|:--|:--|
 | /teams  | GET    | Gibt alle Teams aus  | text/plain | application/json   | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /teams/?name=search| GET  | Game-Liste wird nach bestimmten Parameter durchsucht | text/plain  | application/json   | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /teams/?tag=filter  | GET  | Filtert Games nach einem bestimmten Tag | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
-| /teams/:gameID  | GET    | Gibt Information zu einen bestimmten Game zurück | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/?name=search| GET  | Teams-Liste wird nach bestimmten Parameter durchsucht | text/plain  | application/json   | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/?tag=filter  | GET  | Filtert Teams nach einem bestimmten Tag | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /teams/:gameID  | GET    | Gibt Information zu einen bestimmten Team zurück | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 
 ### Events
 
