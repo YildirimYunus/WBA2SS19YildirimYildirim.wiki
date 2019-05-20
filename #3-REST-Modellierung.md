@@ -41,14 +41,21 @@
 | /events/:eventID | GET  | Gibt ein bestimmtes FanEvent aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)` |
 | /events/:eventID | PUT  | Aktualisiert Informationen über bestimmtes FanEvent | application/json  | application/json  | `200 (OK), 201 (Created), 204 (No Content)`  |
 | /events/:eventID | DELETE  | Löscht bestimmtes FanEvent | application/json  | application/json  | `202 (Accepted), 204 (No Content), 200 (OK), 404 (Not Found)`  |
-| /events/?team=filter | GET | Filtert FanEvents nach den zugehörigen Teams  | text/plain | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /events/?team=filter | GET | Filtert FanEvents nach dem gewünschten Team  | text/plain | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+
+### FußballEvent
+
+| Ressource  | Methode  | Semantik  | Content-type (req)  | Content-type (res)  | Status Codes  |
+|---|:--|:--|:--|:--|:--|
+| /events | GET  | Gibt alle FußballEvents aus | text/plain  | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
+| /events/?team=filter | GET | Filtert FußballEvents nach dem gewünschten Team  | text/plain | application/json  | `200 (OK), 404 (Not Found), 400 (Bad Request)`  |
 
 
 ## 3.2 Ressourcen
 
 Die Definition der Ressourcen wurde abgeleitet von essentiellen Schlüsselwörtern aus dem Exposé.
 Das Exposé beschreibt eine Gruppe von Nutzern (Ressource : User) und deren Zusammentreffen und gemeinsames Schauen in Gruppen (Ressource : FanGruppe) abhängig von der Mannschaft (Ressource : Teams), die sie unterstützen.
-Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Ressource : FanEvent), die ein Nutzer erstellen oder betreten kann.
+Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Ressource : FußballEvent), die von der API zur Verfügung gestellt werden. Für diese Fußballpartien können User bzw. FanGruppen ein gemeinsames Schauen/Public Viewing (Ressource : FanEvent) erstellen.
 
 ## 3.3 HTTP Statuscodes
 
