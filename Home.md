@@ -6,3 +6,5 @@ Dokumentation zum WBA2 Projekt von Yunus Yildirim und Yahya Yildirim
 2. [Modelle](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%232-Modelle)
 
 3. [REST Modellierung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%233-REST-Modellierung)
+
+4. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Use-Cases)
