@@ -12,4 +12,4 @@ Selbstverständlich ist uns bewusst, dass vor allem bei großen und umfangreiche
 JSON ist zwar schneller als eine externe Datenbank, allerdings bei weitem nicht so skalierbar. 
 
 *** 
-[zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
+[Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
