@@ -46,3 +46,5 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf√
 * Abonnieren von GroupLocation in Gruppen
 * Abonnieren von EventLoc in Events
 
+*** 
+[zur√ºck](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
