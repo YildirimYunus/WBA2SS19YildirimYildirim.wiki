@@ -5,7 +5,7 @@ Die Bezeichnung Single-Responsibility Prinzip wurde erstmalig von Robert C. Mart
 Demnach wird im Folgenden ein Entwurf zum Single Responsibility Prinzip im Bezug auf unsere Web-Applikation beschrieben. <br>
 Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf√ºllung von bestimmten Aufgaben beitragen sollen.
 
-## 6.1 Dienstgeber Funktionen
+## 5.1 Dienstgeber Funktionen
 
 ### FanGruppen
 
@@ -37,7 +37,7 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf√
 * Suche nach Usern
 
 
-## 6.2 Dienstnutzer Funktionen 
+## 5.2 Dienstnutzer Funktionen 
 
 * Beziehung der Daten von Dienstgeber
 * Suche nach einer FanGruppe
