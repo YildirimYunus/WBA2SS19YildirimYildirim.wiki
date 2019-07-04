@@ -75,3 +75,6 @@ Außerdem existieren zeitlich begrenzte Veranstaltungen bzw. Fußballpartien (Re
 |  `500 - Internal Server Error` | Allgemeine Meldung, wenn ein unerwarteter Server-Fehler aufgetreten ist und die Anfrage aufgrund dessen nicht ausgeführt werden konnte  |
 |  `501 - Not Implemented` | Die angeforderte Funktionalität einer Anfrage wird zu dem Zeitpunkt nicht bereitgestellt  |
 |  `503 - Service Unavailable` | Der Server ist derzeit nicht verfügbar  |
+
+*** 
+[Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
