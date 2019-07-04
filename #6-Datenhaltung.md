@@ -9,7 +9,7 @@ Aus diesen Gründen haben wir uns letztendlich für JSON entschieden.
 
 Aufgrund der Tatsache, dass unsere Applikation im Rahmen des WBA2 Workshops nicht besonders komplex gestaltet ist und wir deshalb nicht vorhaben eine hohe Dichte an Daten einzuspeisen, haben wir unter anderem aus zeittechnischen Gründen uns dafür entschieden eine lokale Datenbank in Form von JSON zu implementieren.<br>
 Selbstverständlich ist uns bewusst, dass vor allem bei großen und umfangreichen Projekten eine externe Datenbank (wie z.B. MongoDB oder Redis) empfehlenswert ist mit solchen zu arbeiten. 
-JSON ist zwar schneller als eine externe Datenbank, allerdings bei weitem nicht so skalierbar 
+JSON ist zwar schneller als eine externe Datenbank, allerdings bei weitem nicht so skalierbar. 
 
-***
+*** 
 [zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
