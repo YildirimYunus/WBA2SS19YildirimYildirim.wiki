@@ -18,3 +18,5 @@ Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, Fangruppen b
 Diese Gruppen und Events sind ortsabhängig und werden dementsprechend kategorisiert.
 Langfristig soll das System den Nutzer dabei unterstützen Gleichgesinnte zu finden und sich mit diesen organisieren zu können.
  
+*** 
+[Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
