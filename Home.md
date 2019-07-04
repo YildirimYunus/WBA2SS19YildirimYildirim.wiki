@@ -9,4 +9,6 @@ Dokumentation zum WBA2 Projekt von Yunus Yildirim und Yahya Yildirim
 
 4. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Use-Cases)
 
-5. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Datenhaltung)
+5. SRP Analyse
+
+6. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Datenhaltung)
