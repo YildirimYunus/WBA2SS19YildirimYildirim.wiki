@@ -47,4 +47,4 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf�
 * Abonnieren von EventLoc in Events
 
 *** 
-[zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
+[Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
