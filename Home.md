@@ -8,7 +8,7 @@ Inhaltsverzeichnis
 
 3. [REST Modellierung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%233-REST-Modellierung)
 
-4. [Topic Modell](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Topic-Modellierung)
+4. [Topic Modellierung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Topic-Modellierung)
 
 5. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-SRP-Analyse)
 
