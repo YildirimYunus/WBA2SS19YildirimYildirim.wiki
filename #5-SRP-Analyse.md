@@ -12,10 +12,10 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf�
 * Erstellen/Speichern von FanGruppen
 * Bearbeitung von FanGruppen
 * Löschen von FanGruppen
-* Hinzufuegen von GruppenLocation
-* Entfernen von GruppenLocation
+* Hinzufuegen von Location
+* Entfernen von Location
 * Bereitstellung aller FanGruppen
-* Filterung von FanGruppen über GruppenLocation
+* Filterung von FanGruppen über Location
 * Filterung von FanGruppen über Team
 
 ### FanEvents
@@ -23,10 +23,10 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf�
 * Erstellen/Speichern von FanEvents
 * Bearbeiten von FanEvents
 * Löschen von FanEvents
-* Hinzufuegen von EventLoc
-* Entfernen von EventLoc
+* Hinzufuegen von Location
+* Entfernen von Location
 * Bereitstellung aller FanEvents
-* Filterung von FanEvents über EventLoc
+* Filterung von FanEvents über Location
 * Filterung von FanEvents über Team
 
 ### Users
@@ -41,10 +41,8 @@ Hierbei machen wir Auusagen zu den Funktionen einzelner Klassen, welche zur Erf�
 
 * Beziehung der Daten von Dienstgeber
 * Suche nach einer FanGruppe
-* Suche nach FanEvents
-* Abonnieren von FanGruppen
-* Abonnieren von GroupLocation in Gruppen
-* Abonnieren von EventLoc in Events
-
+* Suche nach FanEvent
+* Abonnieren von FanGruppen im Bezug auf Team und/oder Location
+* Abonnieren von FanEvent im Bezug auf Team und/oder Location
 *** 
 [Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
