@@ -1,8 +1,8 @@
-## Über dieses Projekt
+## 1.1 Über dieses Projekt
 
 Diese Dokumentation umfasst den Workshop-Teil des Moduls "Web-basierte Anwendungen 2" bei Prof. Fischer. Zuerst werden die Aufgabenstellung und Anforderungen an das Projekt schrittweise erarbeitet. Dabei werden die Ressourcen REST-konform spezifiziert und mit node.js implementiert. Desweiteren werden die Funktionalitäten und Logik der Anwendung beschrieben. Das Resultat des Projekts wird anschließend analysiert.
 
-## Problemszenario 
+## 1.2 Problemszenario 
 
 Moritz ist 23 Jahre alt und geboren in Köln und leidenschaftlicher Fan des Fc Köln.
 Seit der WM 2014, in der Deutschland Weltmeister geworden ist, ist er auch großer Fan des Public Viewings bzw.
@@ -12,7 +12,7 @@ Ein Wir Gefühl zu schaffen.
 In Köln ist es ihm einfach gefallen solche Events zu organisieren bzw. mit einigen gleichgesinnten Kollegen sich zu treffen und das Spiel zu schauen.
 Jedoch studiert er mittlerweile in Leipzig und er kennt keine Fc Fans mit denen er gemeinsam am Wochenende das Spiel schauen kann.
 
-## Projektziele
+## 1.3 Projektziele
 
 Ziel ist eine Web-Anwendung anzubieten, die dem Nutzer ermöglicht, Fangruppen bzw. nach Events(Fußballpartien) zu suchen bzw. zu erstellen, die seinen Anforderungen entsprechen.
 Diese Gruppen und Events sind ortsabhängig und werden dementsprechend kategorisiert.
