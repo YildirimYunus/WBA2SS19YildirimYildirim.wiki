@@ -1,6 +1,7 @@
 Dokumentation zum WBA2 Projekt von Yunus Yildirim und Yahya Yildirim
 
-# Inhaltsverzeichnis
+Inhaltsverzeichnis
+================
 1. [Exposé](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%231-Exposé)
 * 1.2 [Problemszenario](#problemszenario)
 
