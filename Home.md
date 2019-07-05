@@ -3,7 +3,7 @@ Dokumentation zum WBA2 Projekt von Yunus Yildirim und Yahya Yildirim
 Inhaltsverzeichnis
 ================
 1. [Exposé](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%231-Exposé)
-* [Über dieses Projekt](#über-dieses-projekt)
+* [Über dieses Projekt](#über-dieses-projekthttps://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%231-Exposé)
 * [Problemszenario](#problemszenario)
 2. [Modelle](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%232-Modelle)
 
