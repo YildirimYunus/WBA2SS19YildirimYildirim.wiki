@@ -17,3 +17,5 @@ Inhaltsverzeichnis
 7. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%237-Datenhaltung)
 
 8. [Anwendungslogik](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%238-Anwendungslogik)
+
+9. [Fazit](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%239-Fazit)
