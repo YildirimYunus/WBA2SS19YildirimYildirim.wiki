@@ -23,3 +23,6 @@ Die Publish Subscribe werden in Faye umgesetzt.
 
 * Der Dienstnutzer subscribed automatisch zu diesem Topic, sobald dieser nach einem bestimmten FanEvent anhand von Team und ggf. Location sucht. Bei der Suche muss der User ein Team und gegebenenfalls eine Location angeben.
 * Wenn ein Dienstnutzer ein neues FanEvent erstellt, wird das Team und die Location von diesem FanEvent übernommen und auf dieses Topic gepublished.
+
+*** 
+[Zurück](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki)
