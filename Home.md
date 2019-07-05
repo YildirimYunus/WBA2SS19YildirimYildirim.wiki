@@ -10,7 +10,7 @@ Inhaltsverzeichnis
 
 4. [Topic Modell](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Topic-Modellierung)
 
-5.[Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Use-Cases)
+5. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Use-Cases)
 
 6. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%236-SRP-Analyse)
 
