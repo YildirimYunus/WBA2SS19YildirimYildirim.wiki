@@ -10,9 +10,9 @@ Inhaltsverzeichnis
 
 4. [Topic Modell](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Topic-Modellierung)
 
-5. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Use-Cases)
+5. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-SRP-Analyse)
 
-6. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%236-SRP-Analyse)
+6. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%236-Use-Cases 
 
 7. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%237-Datenhaltung)
 
