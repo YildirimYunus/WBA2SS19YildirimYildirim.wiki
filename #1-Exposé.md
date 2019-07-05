@@ -1,6 +1,6 @@
 ## 1.1 Über dieses Projekt
 
-[gha](#1.2-problemszenario)
+[gha](# 1.2-problemszenario)
 
 
 Diese Dokumentation umfasst den Workshop-Teil des Moduls "Web-basierte Anwendungen 2" bei Prof. Fischer. Zuerst werden die Aufgabenstellung und Anforderungen an das Projekt schrittweise erarbeitet. Dabei werden die Ressourcen REST-konform spezifiziert und mit node.js implementiert. Desweiteren werden die Funktionalitäten und Logik der Anwendung beschrieben. Das Resultat des Projekts wird anschließend analysiert.
