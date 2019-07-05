@@ -8,10 +8,12 @@ Inhaltsverzeichnis
 
 3. [REST Modellierung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%233-REST-Modellierung)
 
-4. [Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Use-Cases)
+4. [Topic Modell](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%234-Topic-Modellierung)
 
-5. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-SRP-Analyse)
+5.[Use Cases](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%235-Use-Cases)
 
-6. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%236-Datenhaltung)
+6. [SRP Analyse](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%236-SRP-Analyse)
 
-7. [Anwendungslogik](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%237-Anwendungslogik)
+7. [Datenhaltung](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%237-Datenhaltung)
+
+8. [Anwendungslogik](https://github.com/YildirimYunus/WBA2SS19YildirimYildirim/wiki/%238-Anwendungslogik)
